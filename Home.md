@@ -2,7 +2,7 @@ Welcome to the SolomonInformationTechnology-SIT- wiki!
 ========================================================
 SolomonInformationTechnology(SIT)   is  a new  IT field  born   at
 
-june 2016. (This  is for U.S ,India,U.k,Asia,Europe).
+june 2016 by wilmix jemin j. (U.S,U.k,Asia,europe,australia,Africa,etc)
 
 
 a) This  field is  meant for  cloudcomputing  and software development. 
@@ -23,3 +23,4 @@ f)  WRIT  (Jdollar section) and other WRIT players  are the  team   players
 
 in SIT.
   
+g) It  is  a friendly  type  Field...
