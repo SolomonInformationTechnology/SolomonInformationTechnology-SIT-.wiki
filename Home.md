@@ -24,3 +24,7 @@ f)  WRIT   and other WRIT players  are the  team   players
 in SIT.
   
 g) It  is  a friendly  type  Field...
+
+
+  
+Note:  SIT  field  is  for  U.S,U.k,Asia,europe,australia,Africa,ARABIA,canada only.
