@@ -27,4 +27,9 @@ g) It  is  a friendly  type  Field...
 
 
   
-Note:  SIT  field  is  for  U.S,U.k,Asia,europe,australia,Africa,ARABIA,canada only.
+Note:  SIT  field  is  for  U.S,U.k,Asia,europe,australia,Africa,ARABIA,canada only.not  for  india.
+
+Note: (SOLOMONINFORMATIONTECHNOLOGY) SIT FIELD  = (AMERICA+EUROPE + ASIA  +AFRICA+ ARABIA+AUSTRALIA +canada+U.K ) IT field companies  is  otherwise  called  as SIT companies.
+
+but  Indian  IT  companies  are   not  included  as  SIT  field  or SIT COMPANIES.
+
